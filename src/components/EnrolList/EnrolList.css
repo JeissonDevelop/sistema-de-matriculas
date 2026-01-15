@@ -1,0 +1,68 @@
+.enrolList {
+    width: 100%;
+    max-width: 900px;
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Estilos para DetailsList de FluentUI */
+.enrolList .ms-DetailsHeader {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 8px 8px 0 0;
+    padding: 0;
+}
+
+.enrolList .ms-DetailsHeader-cell {
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    background: transparent;
+}
+
+.enrolList .ms-DetailsHeader-cellTitle {
+    color: white;
+    font-weight: 700;
+}
+
+.enrolList .ms-DetailsRow {
+    border-bottom: 1px solid #f0f0f0;
+    transition: all 0.2s ease;
+}
+
+.enrolList .ms-DetailsRow:hover {
+    background: #f8f9fa;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.enrolList .ms-DetailsRow-cell {
+    padding: 1rem 0.5rem;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.enrolList svg {
+    font-size: 1.3rem;
+    transition: all 0.2s ease;
+}
+
+.enrolList svg:hover {
+    transform: scale(1.2);
+}
+
+.enrolList .ms-DetailsRow-cell div svg:first-child {
+    color: #667eea;
+}
+
+.enrolList .ms-DetailsRow-cell div svg:first-child:hover {
+    color: #5568d3;
+}
+
+.enrolList .ms-DetailsRow-cell div svg:last-child {
+    color: #e53e3e;
+}
+
+.enrolList .ms-DetailsRow-cell div svg:last-child:hover {
+    color: #c53030;
+}
